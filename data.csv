@@ -1,0 +1,41 @@
+﻿Team Name,Deliverable Id,Deliverable (collection of tasks),Tasks,Automation solution 1,Automation solution 2,Automation solution 3,Automation solution 4,Automation solution 5
+Payments Ops,D001,Daily Payment Processing,"Validate input files, Run payment engine, Post transactions, Generate confirmation, Automate file validation and posting",Yes,Yes,No,No,No
+Payments Ops,D002,Failed Transaction Handling,"Identify failed payments, Analyze error codes, Reprocess transactions, Notify stakeholders, Rule based reprocessing and alerts",Yes,Yes,Yes,No,No
+Payments Ops,D003,Inbound Payment Reconciliation,"Download bank statements, Match payments, Identify breaks, Prepare reconciliation report, Automated reconciliation using matching rules",Yes,Yes,Yes,Yes,No
+Payments Ops,D004,Outbound Payment Reconciliation,"Extract payment files, Match bank debits, Investigate mismatches, Close recon, System driven reconciliation",Yes,Yes,Yes,Yes,No
+Payments Ops,D005,Payment File Validation,"Check file format, Validate mandatory fields, Verify control totals, Approve file, Pre-submission validation workflow",Yes,Yes,No,No,No
+Settlements,D006,Daily Settlement Processing,"Calculate net settlement, Generate settlement report, Post GL entries, Confirm settlement, Automated settlement engine",Yes,Yes,Yes,No,No
+Settlements,D007,Settlement Exception Handling,"Identify settlement breaks, Analyze variance, Correct entries, Repost settlement, Exception workflow automation",Yes,Yes,Yes,Yes,No
+Finance Control,D008,GL Posting for Payments,"Extract payment data, Map GL accounts, Post journal entries, Validate balances, Automated GL interface",Yes,Yes,Yes,No,No
+Finance Control,D009,Payment Accounting Review,"Review daily postings, Check suspense balances, Approve reports, Archive data, Automated variance checks",Yes,Yes,No,No,No
+Treasury,D010,Liquidity Position Reporting,"Pull account balances, Aggregate balances, Generate liquidity report, Distribute report, Automated balance aggregation",Yes,Yes,Yes,No,No
+Payments Ops,D011,ACH Payment Processing,"Prepare ACH file, Validate file, Submit to clearing house, Confirm processing, End-to-end ACH automation",Yes,Yes,Yes,No,No
+Payments Ops,D012,RTGS Payment Processing,"Validate RTGS requests, Authorize payments, Release payments, Confirm settlement, Workflow automation",Yes,Yes,No,No,No
+Payments Ops,D013,NEFT Payment Processing,"Check NEFT batches, Submit to bank, Track status, Close batch, Batch processing automation",Yes,Yes,Yes,No,No
+Payments Ops,D014,SWIFT Message Processing,"Generate SWIFT message, Validate format, Send message, Track acknowledgment, Message generation automation",Yes,Yes,Yes,Yes,No
+Payments Ops,D015,Payment Status Reporting,"Extract transaction status, Compile report, Validate data, Send report, Automated MIS reporting",Yes,Yes,Yes,No,No
+Compliance,D016,Sanctions Screening,"Screen beneficiary names, Review alerts, Clear or block payments, Document decisions, Automated name screening",Yes,Yes,Yes,Yes,No
+Compliance,D017,AML Transaction Monitoring,"Monitor transactions, Generate alerts, Investigate alerts, Close cases, Rules based AML monitoring",Yes,Yes,Yes,Yes,No
+Compliance,D018,Regulatory Payment Reporting,"Identify reportable payments, Prepare reports, Validate data, Submit to regulator, Automated regulatory reporting",Yes,Yes,Yes,No,No
+Risk Ops,D019,High Value Payment Review,"Identify high value payments, Perform risk checks, Approve or reject, Record decision, Threshold based automation",Yes,Yes,No,No,No
+Risk Ops,D020,Dormant Account Payment Check,"Identify dormant accounts, Block payments, Notify teams, Update status, Rule based blocking",Yes,Yes,Yes,No,No
+Payments Ops,D021,Payment Cut-off Monitoring,"Track submission times, Identify late payments, Notify users, Escalate breaches, Automated SLA tracking",Yes,Yes,Yes,No,No
+Payments Ops,D022,Duplicate Payment Detection,"Scan transactions, Identify duplicates, Block duplicates, Report findings, Duplicate detection rules",Yes,Yes,Yes,Yes,No
+Payments Ops,D023,Refund Processing,"Identify refund requests, Validate eligibility, Process refund, Notify customer, Refund workflow automation",Yes,Yes,Yes,No,No
+Customer Support,D024,Payment Query Resolution,"Receive query, Fetch transaction details, Respond to customer, Close ticket, Case management automation",Yes,Yes,No,No,No
+Payments Ops,D025,Chargeback Handling,"Receive chargeback, Analyze reason, Respond to bank, Update records, Chargeback workflow automation",Yes,Yes,Yes,Yes,No
+Payments Ops,D026,Merchant Settlement Reporting,"Extract settlement data, Prepare merchant report, Validate totals, Distribute report, Automated merchant MIS",Yes,Yes,Yes,No,No
+Finance Control,D027,Suspense Account Monitoring,"Monitor suspense balances, Identify aging items, Investigate entries, Clear balances, Automated aging analysis",Yes,Yes,Yes,No,No
+Finance Control,D028,Month End Payment Accruals,"Identify pending payments, Calculate accruals, Post entries, Review balances, Accrual calculation automation",Yes,Yes,No,No,No
+Treasury,D029,Nostro Account Reconciliation,"Download statements, Match transactions, Investigate breaks, Close recon, Automated nostro recon",Yes,Yes,Yes,Yes,No
+Treasury,D030,FX Payment Processing,"Calculate FX rates, Apply conversions, Process payment, Confirm settlement, FX rate integration",Yes,Yes,Yes,No,No
+Payments Ops,D031,Bulk Payment Upload,"Validate bulk file, Upload file, Process payments, Generate summary, File upload automation",Yes,Yes,No,No,No
+Payments Ops,D032,Standing Instruction Processing,"Identify due instructions, Generate payments, Post transactions, Notify customers, Scheduled automation",Yes,Yes,Yes,No,No
+Payments Ops,D033,Payment Reversal Processing,"Identify reversal requests, Validate request, Reverse entry, Notify stakeholders, Automated reversal workflow",Yes,Yes,No,No,No
+Compliance,D034,KYC Payment Validation,"Check KYC status, Block non-compliant payments, Notify teams, Update records, Rule based checks",Yes,Yes,Yes,No,No
+Risk Ops,D035,Velocity Check Monitoring,"Monitor transaction velocity, Trigger alerts, Block suspicious payments, Log incidents, Real-time rules engine",Yes,Yes,Yes,Yes,No
+Payments Ops,D036,Payment File Archival,"Identify completed files, Archive files, Update logs, Confirm retention, Automated archival",Yes,Yes,No,No,No
+Payments Ops,D037,End of Day Payment Reporting,"Extract EOD data, Compile reports, Validate numbers, Distribute reports, Automated EOD reporting",Yes,Yes,Yes,No,No
+Payments Ops,D038,Weekend Payment Scheduling,"Identify weekend payments, Queue payments, Release on business day, Notify users, Scheduler automation",Yes,Yes,No,No,No
+Payments Ops,D039,Payment Channel Monitoring,"Monitor channel health, Detect failures, Trigger alerts, Escalate issues, Monitoring automation",Yes,Yes,Yes,Yes,No
+Payments Ops,D040,Payment SLA Monitoring,"Track processing time, Identify breaches, Notify stakeholders, Generate SLA report, Automated SLA dashboards",Yes,Yes,Yes,No,No
